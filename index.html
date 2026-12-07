@@ -4,29 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Inside the Studio</title>
-<style>
-  :root { color-scheme: light dark; --bg: light-dark(#fcf2e7,#18110e); --ink: light-dark(#322117,#faeddf); --accent: light-dark(#8a4117,#ffbc80); }
-  * { box-sizing: border-box; }
-  body { margin: 0; background: var(--bg); color: var(--ink); font: 1rem/1.6 system-ui, sans-serif; }
-  main { width: min(100% - 2rem, 68rem); margin: 3rem auto; display: grid; gap: 1.5rem; }
-  h1 { font-size: clamp(2.5rem, 7vw, 5rem); line-height: 1; margin: 0; }
-  p { max-width: 38ch; }
-  figure { margin: 0; }
-  .inventaris, .studiohoeken { grid-column: 1 / -1; }
-  .groepen, .beelden { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: 1rem; }
-  .groepen article { border-top: 1px solid var(--accent); padding-block: .75rem; }
-  .groepen h3 { margin-top: 0; }
-  .groepen ul { padding-inline-start: 1.2rem; }
-  .beelden img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: .5rem; }
-  .studiofoto { position: relative; overflow: hidden; aspect-ratio: 591 / 790; border-radius: .5rem; }
-  .studiofoto img { position: absolute; inset: 50% 0 auto; width: 100%; height: auto; transform: translateY(-50%); }
-  figcaption { font-size: .875rem; margin-top: .5rem; }
-  a { color: var(--accent); }
-  footer { width: min(100% - 2rem, 68rem); margin: 2rem auto; }
-  @media (min-width: 46rem) {
-    main { grid-template-columns: minmax(0, 4fr) minmax(0, 5fr); align-items: center; gap: 2rem; }
-  }
-</style>
+<link rel="stylesheet" href="css/site.css">
 <script data-page="https://inside-the-studio.nl" src="scripts/main.js" defer></script>
 </head>
 <body>

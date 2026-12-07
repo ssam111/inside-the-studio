@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Responsive hardloopbeeld</title>
+  <style>
+    html { color-scheme: light dark; }
+    body { margin: 0; background: light-dark(#a9c0d7, #001435); font-family: system-ui, sans-serif; }
+    main { width: min(100% - 2rem, 70rem); margin: 2rem auto; }
+    img { display: block; width: 100%; height: auto; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Responsive hardloopbeeld</h1>
+    <picture>
+      <source media="(min-width: 42rem) and (prefers-color-scheme: dark)" srcset="images/hardlopen-breed-donker.jpg">
+      <source media="(min-width: 42rem)" srcset="images/hardlopen-breed-licht.jpg">
+      <source media="(prefers-color-scheme: dark)" srcset="images/hardlopen-smal-donker.jpg">
+      <img src="images/hardlopen-smal-licht.jpg" alt="Hardlopers in beweging">
+    </picture>
+    <p>Bronfoto: Nike, aangeleverd in het HvA-startpakket.</p>
+  </main>
+</body>
+</html>

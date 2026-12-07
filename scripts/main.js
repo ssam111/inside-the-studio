@@ -1,6 +1,8 @@
 fetch('https://digitaaltuintje.nl/webring.json')
   .then((response) => response.json())
   .then((sites) => {
+    if (!Array.isArray(sites) || sites.length === 0) return
+
     const { dataset } = getDOMStringMap('script[data-page]')
 
     // Find the index for the current page
@@ -82,17 +84,15 @@ function getOutputByIndex(sites, currentIndex) {
  * @returns
  */
 function getRandomSite(sites, currentIndex) {
-  let randomSite = sites[Math.floor(Math.random() * sites.length - 1)]
-
-  if (currentIndex != -1)
-    while (
-      randomSite.url == sites[currentIndex].url ||
-      randomSite.url == getPreviousSite(sites, currentIndex).url ||
-      randomSite.url == getNextSite(sites, currentIndex).url
-    ) {
-      randomSite = sites[Math.floor(Math.random() * sites.length - 1)]
-    }
-  return randomSite
+  // Sla de huidige site en haar buren over als er genoeg sites zijn.
+  const excludedIndices = currentIndex === -1 ? [] : [
+    currentIndex,
+    (currentIndex - 1 + sites.length) % sites.length,
+    (currentIndex + 1) % sites.length,
+  ]
+  const choices = sites.filter((site, index) => !excludedIndices.includes(index))
+  const pool = choices.length ? choices : sites
+  return pool[Math.floor(Math.random() * pool.length)]
 }
 
 /**
@@ -101,7 +101,7 @@ function getRandomSite(sites, currentIndex) {
  * @returns
  */
 function getPreviousSite(sites, currentIndex) {
-  return sites[currentIndex - 1 < 0 ? sites.length : currentIndex - 1]
+  return sites[(currentIndex - 1 + sites.length) % sites.length]
 }
 
 /**

@@ -13,14 +13,20 @@
     <div class="proeven">
       <section>
         <h2>Twee thema’s</h2>
-        <label><input type="checkbox" id="donker"> Donker thema</label>
+        <fieldset>
+          <legend>Thema</legend>
+          <label><input type="radio" name="thema" id="licht" checked> Licht</label>
+          <label><input type="radio" name="thema" id="donker"> Donker</label>
+        </fieldset>
         <div class="thema"><p>Van eerste beat tot laatste mix.</p></div>
       </section>
       <section>
         <h2>Responsive afbeelding</h2>
         <picture>
-          <source media="(min-width: 42rem)" srcset="studio-breed.svg">
-          <img src="studio-detail.svg" width="320" height="180" alt="Illustratie van een mengpaneel">
+          <source media="(min-width: 42rem) and (prefers-color-scheme: dark)" srcset="studio-breed.svg">
+          <source media="(min-width: 42rem)" srcset="studio-breed-licht.svg">
+          <source media="(prefers-color-scheme: dark)" srcset="studio-detail.svg">
+          <img src="studio-detail-licht.svg" width="320" height="180" alt="Illustratie van een mengpaneel">
         </picture>
       </section>
       <section>

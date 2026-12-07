@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grid 101 · Inside the Studio</title>
+<style>
+:root { color-scheme: light dark; --bg: light-dark(#edf1f9,#101526); --tile: light-dark(#fff,#1a2440); --ink: light-dark(#182542,#edf1f9); --accent: light-dark(#244792,#a8c0ff); }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 1rem/1.5 system-ui,sans-serif; }
+main { width: min(100% - 2rem, 68rem); margin: 2rem auto; }
+.regelaars, .kaarten, article { display: grid; gap: 1rem; }
+.regelaars { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.regelaars > div, article { background: var(--tile); padding: 1rem; border-radius: .5rem; }
+.regelaars > div:first-child { grid-column: span 2; }
+.kaarten { grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); }
+article { grid-template-rows: auto auto 1fr auto; align-items: start; }
+article h3, article p { margin: 0; }
+img { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; display: block; }
+a { color: var(--accent); justify-self: start; }
+@media (min-width: 48rem) {
+  .uitgelicht { grid-template-columns: 2fr 3fr; grid-template-rows: auto 1fr auto; }
+  .uitgelicht img { grid-row: 1 / span 3; }
+}
+</style>
+</head>
+<body>
+<main>
+<h1>Grid 101</h1>
+<section aria-labelledby="sporen">
+<h2 id="sporen">Kolommen, ruimte en overspannen</h2>
+<div class="regelaars"><div>Beat</div><div>Stem</div><div>Bas</div><div>Drums</div><div>Mix</div></div>
+</section>
+<section aria-labelledby="kaart">
+<h2 id="kaart">Een kaart die van indeling verandert</h2>
+<article class="uitgelicht">
+<img src="../responsive-garden/studio-eigen.jpg" alt="Studio met een verlicht bureau achterin">
+<h3>Inside the Studio</h3>
+<p>Op mobiel staat de foto boven de tekst. Op een breder scherm staan ze naast elkaar.</p>
+<a href="../responsive-garden/index.html">Bekijk de Flowstate-proef</a>
+</article>
+</section>
+<section aria-labelledby="cards">
+<h2 id="cards">Een zelfgroeiend kaartenraster</h2>
+<div class="kaarten">
+<article><img src="../responsive-garden/studio-overzicht.jpg" alt="Werkplek achterin de studio"><h3>Ritme</h3><p>Een patroon herhalen en variëren.</p><a href="../responsive-garden/index.html#studiohoeken">Bekijk de studio</a></article>
+<article><img src="../responsive-garden/studio-werkplek.jpg" alt="Werkplek met microfoon naast het bureau"><h3>Stem</h3><p>Vocalen opnemen en in de mix plaatsen.</p><a href="../responsive-garden/index.html#studiohoeken">Bekijk de studio</a></article>
+<article><img src="../responsive-garden/studio-zithoek.jpg" alt="Zithoek in de muziekstudio"><h3>Mix</h3><p>Geluiden ruimte en balans geven.</p><a href="../responsive-garden/index.html#studiohoeken">Bekijk de studio</a></article>
+</div>
+</section>
+<p>De afbeeldingen zijn visualisaties van mijn eigen studio.</p>
+</main>
+</body>
+</html>
