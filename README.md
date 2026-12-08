@@ -42,7 +42,7 @@ Maak een presentatie van vijf minuten met maximaal vijftien slides, ongeveer vij
 
 ### [Visual research](https://dlo.mijnhva.nl/d2l/common/dialogs/quickLink/quickLink.d2l?ou=759393&type=content&rcode=5A5AD6A8-DE14-49BB-9121-D347F48A3226-2558777)
 
-Verzamel ongeveer 25 beelden bij je sfeerwoord en vertaal vier gekozen beelden naar ontwerpkeuzes. [Het visuele onderzoek](visual-research/onderzoek.md) bevat 25 bestaande bronbeelden en vier uitgewerkte schetsuitgangspunten, samengesteld met Codex. Mijn studiovisualisaties staan daar apart als conceptreferentie; de fysieke schetsen zijn nog open.
+Verzamel ongeveer 25 beelden bij je sfeerwoord en vertaal vier gekozen beelden naar ontwerpkeuzes. [Het visuele onderzoek](visual-research/onderzoek.md) bevat 25 bestaande bronbeelden en vier uitgewerkte schetsuitgangspunten, samengesteld met Codex. De drie overzichten staan ook op [Miro klas 202](https://miro.com/app/board/uXjVEPsd7bc=/?moveToWidget=3458764692878344721&cot=14). Mijn studiovisualisaties staan apart als conceptreferentie; de fysieke schetsen zijn nog open.
 
 ![Visualisatie van mijn studio vanuit de deur](oefeningen/responsive-garden/studio-ingang.jpg)
 

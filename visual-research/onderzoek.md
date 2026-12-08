@@ -4,6 +4,8 @@
 
 Dit is een **met Codex samengestelde onderzoeksselectie**. De 25 beelden hieronder zijn bestaande foto’s en posterbeelden van externe makers, geen AI-generaties en geen foto’s van mijn eigen studio. De door mij aangeleverde [studiovisualisatie](../oefeningen/responsive-garden/studio-ingang.jpg) is alleen een conceptreferentie en telt niet mee. De fysieke schetsen zijn hier nog niet gemaakt.
 
+[De drie overzichten op Miro klas 202](https://miro.com/app/board/uXjVEPsd7bc=/?moveToWidget=3458764692878344721&cot=14)
+
 ## 1. Directe visuele vertaling
 
 Kijk naar handelingen en objecten: produceren, opnemen, luisteren en mixen. De bruikbare kenmerken zijn de donkere ruimte, één verlicht werkgebied, rijen knoppen en toetsen en het afzonderen van geluid.
