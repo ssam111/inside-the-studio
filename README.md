@@ -36,10 +36,6 @@ Kies een persoonlijk onderwerp en een sfeerwoord. Mijn onderwerp is mijn eigen s
 
 Bekijk twee Digital Gardens en beschrijf wat je ziet in toon, inhoud en ervaring. Mijn eigen vergelijking van twee voorbeelden ontbreekt nog.
 
-### [HTML-presentatie](https://dlo.mijnhva.nl/d2l/common/dialogs/quickLink/quickLink.d2l?ou=759393&type=content&rcode=5A5AD6A8-DE14-49BB-9121-D347F48A3226-2572578)
-
-Maak een presentatie van vijf minuten met maximaal vijftien slides, ongeveer vijftig beelden, tien links en een intro van maximaal 180 tekens. Er staat op GitHub alleen een startmodel; mijn eigen presentatie ontbreekt.
-
 ### [Visual research](https://dlo.mijnhva.nl/d2l/common/dialogs/quickLink/quickLink.d2l?ou=759393&type=content&rcode=5A5AD6A8-DE14-49BB-9121-D347F48A3226-2558777)
 
 Verzamel ongeveer 25 directe beelden, zoek daarna abstract naar vorm, kleur en typografie, en kies vier beelden als uitgangspunt voor schetsen. [Het visuele onderzoek](visual-research/onderzoek.md) toont 25 directe en 25 abstracte bronbeelden, een selectie van twaalf naar vier en een voorlopige stijlrichting. De vier borden staan ook op [Miro klas 202](https://miro.com/app/board/uXjVEPsd7bc=/?moveToWidget=3458764692878344721&cot=14). Dit onderzoek is met Codex samengesteld; mijn studiovisualisaties staan apart en de fysieke schetsen zijn nog open.
